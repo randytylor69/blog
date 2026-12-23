@@ -11,3 +11,5 @@
 08-31 | [September](https://github.com/randytylor69/blog/blob/main/posts/10-19/13.%20September.md)
 
 11-28 | [November: Relearning C](https://github.com/randytylor69/blog/blob/main/posts/10-19/14.%20Relearn%20C.md)
+
+12-22 | [December: Note-taking App](https://github.com/randytylor69/blog/blob/main/posts/10-19/15.%20Prototyping%20a%20Note-taking%20App.md)
